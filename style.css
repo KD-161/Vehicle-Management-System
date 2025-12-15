@@ -1,0 +1,18 @@
+body { background:#f1f5f9; }
+.sidebar {
+    width:220px;
+    height:100vh;
+    position:fixed;
+    background:#0f172a;
+    padding:15px;
+}
+.sidebar a {
+    color:#cbd5e1;
+    display:block;
+    padding:10px;
+    text-decoration:none;
+    border-radius:8px;
+}
+.sidebar a:hover { background:#1e293b; color:#fff; }
+.content { margin-left:240px; padding:20px; }
+.card { border-radius:16px; }
